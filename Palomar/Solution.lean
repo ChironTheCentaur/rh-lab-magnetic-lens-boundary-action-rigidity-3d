@@ -169,7 +169,7 @@ theorem magnetic_xray_injective_positive_curv_2d {L T κ : ℝ} (hL : 0 < L)
           (fun t => f (xy2 (odeFlowEps (magGeodesicVecField μ lam) t p)) +
             oneFormEval μ α₀ α₁ (odeFlowEps (magGeodesicVecField μ lam) t p)) := by
         funext t; rw [magFlowEps_eq hM hKLip t p]; rfl
-      rw [heq]; exact hxray p hp0 hp1
+      exact (congrArg (fun F : ℝ → ℝ => ∫ t in (-T)..T, F t) heq).trans (hxray p hp0 hp1)
 
 theorem mag_boundary_action_deformation_rigidity_positive_curv_2d {L T κ : ℝ} (hL : 0 < L)
     (hκ : 0 ≤ κ) (hsmall : κ * T ^ 2 < 1)
@@ -265,7 +265,7 @@ theorem magnetic_xray_injective_positive_curv_3d {L T κ : ℝ} (hL : 0 < L)
           oneFormEval (μZ z) (fun q => α₀ (mk3 (q 0) (q 1) z)) (fun q => α₁ (mk3 (q 0) (q 1) z))
             (odeFlowEps (magGeodesicVecField (μZ z) (lamZ z)) t p)) := by
       funext t; rw [magFlowEps_eq hM hKLip t p]; rfl
-    rw [heq]; exact hxray p hp0 hp1
+    exact (congrArg (fun F : ℝ → ℝ => ∫ t in (-T)..T, F t) heq).trans (hxray p hp0 hp1)
   · intro x hx
     obtain ⟨hμ, hlam, hK, hW, hconv, hesc, hxray⟩ := hX x hx
     have hW' : MathlibExt.Analysis.Scattering.GeodesicFlowXRayPassage2D.IsBoundedContDiff 3
@@ -285,7 +285,7 @@ theorem magnetic_xray_injective_positive_curv_3d {L T κ : ℝ} (hL : 0 < L)
           oneFormEval (μX x) (fun q => α₁ (mk3 x (q 0) (q 1))) (fun q => α₂ (mk3 x (q 0) (q 1)))
             (odeFlowEps (magGeodesicVecField (μX x) (lamX x)) t p)) := by
       funext t; rw [magFlowEps_eq hM hKLip t p]; rfl
-    rw [heq]; exact hxray p hp0 hp1
+    exact (congrArg (fun F : ℝ → ℝ => ∫ t in (-T)..T, F t) heq).trans (hxray p hp0 hp1)
 
 theorem mag_boundary_action_deformation_rigidity_positive_curv_3d {L T κ : ℝ} (hL : 0 < L)
     (hκ : 0 ≤ κ) (hsmall : κ * T ^ 2 < 1)
