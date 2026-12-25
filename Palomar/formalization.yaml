@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Positive-Curvature Magnetic X-Ray and Boundary-Action Deformation Rigidity in 2D and 3D (K_mag > 0, kappa * T^2 < 1)
+  description: 'Standalone Lean 4 (v4.36.0) + Mathlib formalization breaking the non-positive magnetic curvature barrier (K_mag <= 0) in 2D and 3D magnetic geometric inverse problems following Dairbekov-Paternain-Stefanov-Uhlmann (2007): (1) establishes exact magnetic Liouville volume invariance and a universal curved magnetic Poincare inequality with uniform escape time T (no curvature sign assumption), discharging both the assumed transport solution u and assumed Poincare constant C_P; (2) proves 2D and 3D cube magnetic X-ray solenoidal injectivity under K_mag <= kappa with kappa * T^2 < 1 (allowing strictly positive K_mag > 0); (3) combines the exact first variation of the Mane magnetic boundary action with positive-curvature Pestov injectivity to prove 2D and 3D magnetic boundary-action deformation rigidity; and (4) constructs a concrete zero-hypothesis C^infty witness with strictly positive magnetic curvature K_mag(0, 0, pi/2) = +3/1250 > 0 satisfying every flow, convexity, escape, and sub-threshold (9/500) * T^2 < 1 condition.'
+  authors:
+  - Skyler Niedzielski
+  license: Apache-2.0
+  responsible_maintainers:
+  - Skyler Niedzielski
+classification:
+  arxiv:
+  - math.DG
+  - math.AP
+  msc2020:
+  - 53C65
+  - 35R30
+  - 37J39
+sources:
+- title: The boundary rigidity problem in the presence of a magnetic field
+  authors:
+  - Nurlan S. Dairbekov
+  - Gabriel P. Paternain
+  - Plamen Stefanov
+  - Gunther Uhlmann
+  type: paper
+  location: Advances in Mathematics 216 (2007), no. 2, 535-609; doi:10.1016/j.aim.2007.05.014
+  relationship: adapts
+  author_endorsement: n/a
+  note: Proves end-to-end 2D and 3D magnetic X-ray solenoidal injectivity and Mane magnetic boundary-action deformation rigidity in the strictly positive magnetic curvature regime K_mag <= kappa with kappa * T^2 < 1, discharging both the transport-solution and Poincare-constant hypotheses via exact magnetic Liouville volume preservation and exhibiting a concrete strictly positive magnetic curvature witness (K_mag(0, 0, pi/2) = +3/1250 > 0).
+completeness:
+  scope: complete
+  note: All 5 comparator theorems in Palomar/Solution.lean compile with zero sorry, zero native_decide, and strictly standard Lean axioms (propext, Classical.choice, Quot.sound).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude Opus
+    - Gemini
+    framework: Antigravity agentic Lean 4 workflow
+    tool_setup: Human-directed AI proof-engineering workflow using Lean 4.36.0 and Mathlib v4.36.0.
+    cost:
+      wall_time: not tracked
+      spend_usd: subscription-based
+      hardware: cloud Linux VM
+    prompting_notes: Formalized magnetic Liouville divergence and volume invariance, universal curved magnetic Poincare inequality, exact first variation of the 2D Mane magnetic action functional, 2D and 3D cube positive-curvature magnetic X-ray injectivity and boundary-action deformation rigidity under kappa * T^2 < 1, and a concrete strictly positive magnetic curvature witness.
+  spend_usd: subscription-based
+  notes: Directed and maintained by Skyler Niedzielski using AI coding agents.
+fidelity:
+  divergences: 'None between Palomar.Challenge and Palomar.Solution. All 2D and 3D theorems require zero assumed transport solution u and zero assumed Poincare constant C_P, working directly from vanishing magnetic geodesic X-ray integrals or stationary Mane magnetic boundary action under K_mag <= kappa with kappa * T^2 < 1 (allowing strictly positive K_mag > 0).'
+review:
+  status: self-assessed
+  reviewers:
+  - Skyler Niedzielski
+  notes: Verified from scratch under Lean 4.36.0 / Mathlib v4.36.0 with zero sorry and strictly standard axioms.
+alignment:
+  namespace: MagneticLensBoundaryActionRigidity3DChallenge
+  statements:
+  - source: 2D positive-magnetic-curvature X-ray solenoidal injectivity (K_mag <= kappa, kappa * T^2 < 1)
+    lean: MagneticLensBoundaryActionRigidity3DChallenge.magnetic_xray_injective_positive_curv_2d
+    module: Palomar.Solution
+    status: proved
+    note: Bridges via odeFlowEps and isBoundedContDiff_bounds to MagneticLensRigidity3D.magnetic_xray_injective_positive_curv_2D.
+  - source: 2D positive-magnetic-curvature boundary-action deformation rigidity (K_mag <= kappa, kappa * T^2 < 1)
+    lean: MagneticLensBoundaryActionRigidity3DChallenge.mag_boundary_action_deformation_rigidity_positive_curv_2d
+    module: Palomar.Solution
+    status: proved
+    note: Bridges to MagneticLensRigidity3D.magBoundaryAction_deformation_rigidity_positive_curv_2D.
+  - source: 3D cube positive-magnetic-curvature X-ray solenoidal injectivity via 2D slice gluing
+    lean: MagneticLensBoundaryActionRigidity3DChallenge.magnetic_xray_injective_positive_curv_3d
+    module: Palomar.Solution
+    status: proved
+    note: Bridges to MagneticLensRigidity3D.magnetic_xray_injective_positive_curv_3D.
+  - source: 3D cube positive-magnetic-curvature boundary-action deformation rigidity via 2D slice gluing
+    lean: MagneticLensBoundaryActionRigidity3DChallenge.mag_boundary_action_deformation_rigidity_positive_curv_3d
+    module: Palomar.Solution
+    status: proved
+    note: Bridges to MagneticLensRigidity3D.magBoundaryAction_deformation_rigidity_positive_curv_3D.
+  - source: Concrete strictly positive magnetic curvature witness (K_mag(0, 0, pi/2) = +3/1250 > 0)
+    lean: MagneticLensBoundaryActionRigidity3DChallenge.concrete_positive_magnetic_curvature_witness
+    module: Palomar.Solution
+    status: proved
+    note: Bridges from MagneticLensRigidity3D.concrete_positive_mag_curv_witness.
+acknowledgements: Built on Lean 4 (v4.36.0) and Mathlib (v4.36.0); includes upstream Apache-2.0 helper modules from facebookresearch/atlas-lean (see NOTICE and LICENSE.atlas).
+related_formalizations: []

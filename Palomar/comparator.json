@@ -1,0 +1,41 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "MagneticLensBoundaryActionRigidity3DChallenge.magnetic_xray_injective_positive_curv_2d",
+    "MagneticLensBoundaryActionRigidity3DChallenge.mag_boundary_action_deformation_rigidity_positive_curv_2d",
+    "MagneticLensBoundaryActionRigidity3DChallenge.magnetic_xray_injective_positive_curv_3d",
+    "MagneticLensBoundaryActionRigidity3DChallenge.mag_boundary_action_deformation_rigidity_positive_curv_3d",
+    "MagneticLensBoundaryActionRigidity3DChallenge.concrete_positive_magnetic_curvature_witness"
+  ],
+  "definition_names": [
+    "MagneticLensBoundaryActionRigidity3DChallenge.R2",
+    "MagneticLensBoundaryActionRigidity3DChallenge.R3",
+    "MagneticLensBoundaryActionRigidity3DChallenge.b3",
+    "MagneticLensBoundaryActionRigidity3DChallenge.mk2",
+    "MagneticLensBoundaryActionRigidity3DChallenge.mk3",
+    "MagneticLensBoundaryActionRigidity3DChallenge.xy2",
+    "MagneticLensBoundaryActionRigidity3DChallenge.e2",
+    "MagneticLensBoundaryActionRigidity3DChallenge.d2",
+    "MagneticLensBoundaryActionRigidity3DChallenge.dR",
+    "MagneticLensBoundaryActionRigidity3DChallenge.hypConfFactor",
+    "MagneticLensBoundaryActionRigidity3DChallenge.gaussCurv2D",
+    "MagneticLensBoundaryActionRigidity3DChallenge.vfXperp",
+    "MagneticLensBoundaryActionRigidity3DChallenge.magCurv2D",
+    "MagneticLensBoundaryActionRigidity3DChallenge.oneFormEval",
+    "MagneticLensBoundaryActionRigidity3DChallenge.magGeodesicVecField",
+    "MagneticLensBoundaryActionRigidity3DChallenge.odeFlowEps",
+    "MagneticLensBoundaryActionRigidity3DChallenge.IsBoundedContDiff",
+    "MagneticLensBoundaryActionRigidity3DChallenge.IsMagConvexSquareEps",
+    "MagneticLensBoundaryActionRigidity3DChallenge.HasUniformMagEscapeTimeEps",
+    "MagneticLensBoundaryActionRigidity3DChallenge.magCurveAction2D",
+    "MagneticLensBoundaryActionRigidity3DChallenge.posMagPot1",
+    "MagneticLensBoundaryActionRigidity3DChallenge.posMagField"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

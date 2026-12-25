@@ -1,0 +1,19 @@
+{
+  "title": "Positive-Curvature Magnetic X-Ray and Boundary-Action Deformation Rigidity in 2D and 3D in Lean 4",
+  "creators": [
+    {
+      "name": "Niedzielski, Skyler"
+    }
+  ],
+  "license": "Apache-2.0",
+  "upload_type": "software",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "magnetic geodesic flow",
+    "magnetic X-ray transform",
+    "boundary action rigidity",
+    "positive magnetic curvature",
+    "inverse problems"
+  ]
+}

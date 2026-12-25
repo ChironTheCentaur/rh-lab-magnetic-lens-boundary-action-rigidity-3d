@@ -1,0 +1,13 @@
+/-
+Copyright 2026 Skyler Niedzielski.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+-/
+module
+
+public import Palomar.Solution
+
+#print axioms MagneticLensBoundaryActionRigidity3DChallenge.magnetic_xray_injective_positive_curv_2d
+#print axioms MagneticLensBoundaryActionRigidity3DChallenge.mag_boundary_action_deformation_rigidity_positive_curv_2d
+#print axioms MagneticLensBoundaryActionRigidity3DChallenge.magnetic_xray_injective_positive_curv_3d
+#print axioms MagneticLensBoundaryActionRigidity3DChallenge.mag_boundary_action_deformation_rigidity_positive_curv_3d
+#print axioms MagneticLensBoundaryActionRigidity3DChallenge.concrete_positive_magnetic_curvature_witness
