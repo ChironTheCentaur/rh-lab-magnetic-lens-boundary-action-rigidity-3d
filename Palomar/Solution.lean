@@ -106,7 +106,8 @@ private lemma toExtMagConvex {a : ℝ} {μ lam : R2 → ℝ} {M K : ℝ≥0}
   have hres := h p t₁ t₂ t ht1 ht2
     (by rwa [magFlowEps_eq hM hK t₁ p]) (by rwa [magFlowEps_eq hM hK t₁ p])
     (by rwa [magFlowEps_eq hM hK t₂ p]) (by rwa [magFlowEps_eq hM hK t₂ p])
-  exact ⟨by rwa [← magFlowEps_eq hM hK t p], by rwa [← magFlowEps_eq hM hK t p]⟩
+  exact ⟨by rw [← magFlowEps_eq hM hK t p]; exact hres.1,
+    by rw [← magFlowEps_eq hM hK t p]; exact hres.2⟩
 
 private lemma fromExtMagConvex {a : ℝ} {μ lam : R2 → ℝ} {M K : ℝ≥0}
     (hM : ∀ p, ‖MathlibExt.Analysis.Scattering.MagneticGeodesicFlowXRayPassage2D3D.magGeodesicVecField μ lam p‖ ≤ M)
@@ -117,7 +118,8 @@ private lemma fromExtMagConvex {a : ℝ} {μ lam : R2 → ℝ} {M K : ℝ≥0}
   have hres := h p t₁ t₂ t ht1 ht2
     (by rwa [← magFlowEps_eq hM hK t₁ p]) (by rwa [← magFlowEps_eq hM hK t₁ p])
     (by rwa [← magFlowEps_eq hM hK t₂ p]) (by rwa [← magFlowEps_eq hM hK t₂ p])
-  exact ⟨by rwa [magFlowEps_eq hM hK t p], by rwa [magFlowEps_eq hM hK t p]⟩
+  exact ⟨by rw [magFlowEps_eq hM hK t p]; exact hres.1,
+    by rw [magFlowEps_eq hM hK t p]; exact hres.2⟩
 
 private lemma toExtMagEscape {L T : ℝ} {μ lam : R2 → ℝ} {M K : ℝ≥0}
     (hM : ∀ p, ‖MathlibExt.Analysis.Scattering.MagneticGeodesicFlowXRayPassage2D3D.magGeodesicVecField μ lam p‖ ≤ M)
