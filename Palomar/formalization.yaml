@@ -50,7 +50,7 @@ automation:
   spend_usd: subscription-based
   notes: Directed and maintained by Skyler Niedzielski using AI coding agents.
 fidelity:
-  divergences: 'None between Palomar.Challenge and Palomar.Solution. All 2D and 3D theorems require zero assumed transport solution u and zero assumed Poincare constant C_P, working directly from vanishing magnetic geodesic X-ray integrals or stationary Mane magnetic boundary action under K_mag <= kappa with kappa * T^2 < 1 (allowing strictly positive K_mag > 0).'
+  divergences: 'None between Palomar.Challenge and Palomar.Solution. All 2D and 3D theorems require zero assumed transport solution u and zero assumed Poincare constant C_P under K_mag <= kappa with kappa * T^2 < 1 (allowing K_mag > 0); the 2D theorems work along full 2D curved conformal magnetic geodesics, while the 3D cube theorems assume 2D planar magnetic X-ray / boundary-action data on horizontal z-slices and vertical x-slices and glue the resulting 2D potentials across slices.'
 review:
   status: self-assessed
   reviewers:
